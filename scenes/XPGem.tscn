@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://xpgem"]
+
+[ext_resource type="Script" path="res://scripts/XPGem.gd" id="1_xpgem"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 8.0
+
+[node name="XPGem" type="Area2D"]
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1_xpgem")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1")
+
+[node name="Visual" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -8, 6, 0, 0, 8, -6, 0)
+color = Color(0.2, 0.9, 0.3, 1.0)

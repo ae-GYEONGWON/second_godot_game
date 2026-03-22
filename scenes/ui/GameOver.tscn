@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://gameover"]
+
+[ext_resource type="Script" path="res://scripts/GameOver.gd" id="1_gameover"]
+
+[node name="GameOver" type="CanvasLayer"]
+visible = false
+script = ExtResource("1_gameover")

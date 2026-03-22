@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Write(**)",
+      "Edit(**)",
+      "Bash(godot*)",
+      "Bash(mkdir*)",
+      "Bash(ls*)",
+      "Bash(cat*)",
+      "Bash(cp*)",
+      "Bash(mv*)",
+      "Bash(git*)",
+      "Bash(echo*)"
+    ],
+    "deny": []
+  }
+}
